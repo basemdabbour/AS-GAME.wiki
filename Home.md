@@ -58,29 +58,29 @@ Note: the board is numbered as keyboard number pad as per the following sample:
 In this program, the Tic Tac Toe board is simply represented as a list of strings. Each string will represent one of the nine spaces on the board (either be 'X' for the X player, 'O' for the O player, or a single space ' ' for a blank space.). To make it easier to remember which index in the list is for which space, same as the numbers on a keyboard’s number keypad, as per the Figure 4 we can also agree that list of 10 strings stored in variable board will make board [5] in center, board [1] in bottom left and board [6] in the right side and so on so forth 
 
 Functions:
-•	GameBoard() : function to draw the board of strings (1 till 9)
+•	**GameBoard() :** function to draw the board of strings (1 till 9)
 
-•	inputPlayerletter() : function so the player can choose which letter will start with “X” or “O” , and the computer will get the second letter.
+•	**inputPlayerletter() :** function so the player can choose which letter will start with “X” or “O” , and the computer will get the second letter.
 
-•	whoGoesFirst() : function to randomly choose the player who will go first in the game , in this case player or computer 
+•	**whoGoesFirst() :** function to randomly choose the player who will go first in the game , in this case player or computer 
 
-•	playAgain() : Function to repeat the game again by using “random.randint(0, 1) == 0” , if (0) the computer will have the first move , (1) the player will have the first move 
+•	**playAgain() :** Function to repeat the game again by using “random.randint(0, 1) == 0” , if (0) the computer will have the first move , (1) the player will have the first move 
 
-•	MakeAMove() : Function to pass the parameter for the borad[ ] with chosen letter by player or computer 
+•	**MakeAMove() :** Function to pass the parameter for the borad[ ] with chosen letter by player or computer 
 
-•	isWinner(): Function with long return line to check if there is three spaces in board filled with same letter horizontally , vertically or diagonally 
+•	**isWinner():** Function with long return line to check if there is three spaces in board filled with same letter horizontally , vertically or diagonally 
 
-•	getboardCopy() : Function to make copy of the board of TTT in the game , making append to the board with new copy of it without changing the original board and moves has been played before.
+•	**getboardCopy() :** Function to make copy of the board of TTT in the game , making append to the board with new copy of it without changing the original board and moves has been played before.
 
-•	FreeSpace(): Function to check if the entire board filled with sting or not , make sure to choose the right empty slot to make a move, otherwise a message will pop up to ask for available move.
+•	**FreeSpace():** Function to check if the entire board filled with sting or not , make sure to choose the right empty slot to make a move, otherwise a message will pop up to ask for available move.
 
-•	getPlayerMove(): Function to ask the player to enter the number of the space that wants to move on , the (while) loop here makes sure that the player is choosing the empty space each move and check if the space is already taken before or not by calling FreeSpace() , and finally return the move as integer from string.
+•	**getPlayerMove():** Function to ask the player to enter the number of the space that wants to move on , the (while) loop here makes sure that the player is choosing the empty space each move and check if the space is already taken before or not by calling FreeSpace() , and finally return the move as integer from string.
 
-•	 chooseRandomMoveFromList(): Function will first check that the space is valid to make a move on , and returns a valid move from the passed list on the passed board and None in case of no valid/true move made.
+•	 **chooseRandomMoveFromList():** Function will first check that the space is valid to make a move on , and returns a valid move from the passed list on the passed board and None in case of no valid/true move made.
 
-•	getComputerMove() :The algorithm which has been used in TTT game is simple algorithm to compute the results , this algorithm is implemented and used in the getComputerMove() function.
+•	**getComputerMove():** The algorithm which has been used in TTT game is simple algorithm to compute the results , this algorithm is implemented and used in the getComputerMove() function.
 
-•	isboardFull() : Function that returns True in case all moves(10 strings 1-9, index 0 not used) has already passed through with “X” or “O” , and False in case of any spaces found not filled yet , in other words , isbordFull() invert function of FreeSpace(). 
+•	**isboardFull():** Function that returns True in case all moves(10 strings 1-9, index 0 not used) has already passed through with “X” or “O” , and False in case of any spaces found not filled yet , in other words , isbordFull() invert function of FreeSpace(). 
 
 
 # 6.	UML Diagrams :
@@ -101,7 +101,7 @@ By creating new project with token name either existing one or generate new whic
 
 the following command will scan the code and do the test:
 
-sonar-scanner.bat -Dsonar.projectKey=AS-GAME -Dsonar.organization=basemdabbour-github -Dsonar.sources=. -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=ca8628234e17b3cb7011afc999c047e0226ac2d7
+`sonar-scanner.bat -Dsonar.projectKey=AS-GAME -Dsonar.organization=basemdabbour-github -Dsonar.sources=. -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=ca8628234e17b3cb7011afc999c047e0226ac2d7`
 
 and the result will be like this :
 
