@@ -46,7 +46,7 @@ Please copy the code from below link to your shell and run it:
 Here is how the Flowchart for Tic Tac Toy look like, in this game the player (you) will choose between X and O and who take the first turn will be randomly choosen by using random module in python 
 “ import random ” :
 
-# TTT Flowchart
+**TTT Flowchart**
 ![image](https://user-images.githubusercontent.com/32684082/35982148-5a052e5a-0cef-11e8-891e-e793189dffb4.png)
  
 Note: the board is numbered as keyboard number pad as per the following sample:
@@ -101,7 +101,7 @@ By creating new project with token name either existing one or generate new whic
 
 the following command will scan the code and do the test:
 
-`sonar-scanner.bat -Dsonar.projectKey=AS-GAME -Dsonar.organization=basemdabbour-github -Dsonar.sources=. -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=ca8628234e17b3cb7011afc999c047e0226ac2d7`
+` sonar-scanner.bat -Dsonar.projectKey=AS-GAME -Dsonar.organization=basemdabbour-github -Dsonar.sources=. -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=ca8628234e17b3cb7011afc999c047e0226ac2d7 `
 
 and the result will be like this :
 
@@ -112,7 +112,7 @@ and the result will be like this :
 Writing any software is the most complicated endeavors for human , as Bidan Kernigan the co-author of the AWK PL who sumed up the true nature of software development in his book, said
 "Controlling complexity is the essence of software development. The harsh reality of real world software development is that software is often created with intentional, or unintentional, complexity and a disregard for maintainability, testability, and quality. The end result of this unfortunate reality is software that can become increasingly difficult and expensive to maintain and that fails sporadically and even spectacularly."
 
-1.	Always use Class-functions approach :
+**1.	Always use Class-functions approach :**
 using function is a block of reusable line of codes that is used to perform a specific action and its one of the important steps when writing software code in any programing language 
 list of advantages :
 •	Reducing duplication of code
@@ -122,7 +122,7 @@ list of advantages :
 •	Information hiding
 you can see all TicTacToy functions previouslly in section 5 - Game In Details 
 
-2.	Use modeul carefully :
+**2.	Use modeul carefully :**
 
 A module can contain executable statements as well as function definitions. 
 These statements are intended to initialize the module. They are executed only the first time the module name is encountered in an import statement.
@@ -143,11 +143,13 @@ if len(possibLMoves) != 0:
     else:
         return None
 	
-3.	Organize your code:
+**3.	Organize your code:**
 dont make your code messy especcially if you are writing thousands of lines of code, organise your python code by listing all functions first in the body and then the main
-4.	Use #Comments :
+
+**4.	Use #Comments :**
 always use #comments in your project to descripe what this lines of code do?, not just for your future referance , but also for other people who might end up reading your project and evaluateing it.
-5.	 A clean code hypothetical test :
+
+**5.	 A clean code hypothetical test :**
 Always make hyposis to check if there is any problem and solution for it: run tests on your code multiple times with different approach to insure and prove that your software can continously works without breaking down so bad such as the follwoing snippit code :
 
     #Check if the player could win on their next move, and block them.
@@ -203,20 +205,13 @@ There are several examples of public DSL which are used a lot :
 
 
 @startuml
-
 actor Customer1
-
 actor Customer2
-
 database database
-
 Customer1 -> Supplier: Ask a refund 
- 
 Supplier -> database: Verify the data
-
 Supplier -> MyUser: Issue a refund
-
-@enduml
+@enduml`
 
 
 From that code, we will get the following sequance diagram :
