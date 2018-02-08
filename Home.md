@@ -40,8 +40,7 @@ And when the bord fills up with neither player winning the game break even.
 
 # 3.	The Tic Tac Toy source code :
 Please copy the code from below link to your shell and run it:
-
-https://github.com/basemdabbour/AS-GAME/blob/master/tictactoy-DS-AS-2018.py
+[source code]( https://github.com/basemdabbour/AS-GAME/blob/master/tictactoy-DS-AS-2018.py)
 
 # 4.	Game Design: 
 Here is how the Flowchart for Tic Tac Toy look like, in this game the player (you) will choose between X and O and who take the first turn will be randomly choosen by using random module in python 
@@ -102,7 +101,7 @@ By creating new project with token name either existing one or generate new whic
 
 the following command will scan the code and do the test:
 
-# **sonar-scanner.bat -Dsonar.projectKey=AS-GAME -Dsonar.organization=basemdabbour-github -Dsonar.sources=. -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=ca8628234e17b3cb7011afc999c047e0226ac2d7**
+sonar-scanner.bat -Dsonar.projectKey=AS-GAME -Dsonar.organization=basemdabbour-github -Dsonar.sources=. -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=ca8628234e17b3cb7011afc999c047e0226ac2d7
 
 and the result will be like this :
 
