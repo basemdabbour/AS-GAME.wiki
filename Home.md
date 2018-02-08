@@ -26,6 +26,8 @@ Student : Basem Dabbour
 # 13.	..........Scala Code 
 
 
+***
+
 
 # 1.	Introduction: 
 
@@ -33,14 +35,20 @@ Tic Tac Toe is a  game against a simple artificial intelligence. An artificial i
 Back when we were a kids , two childrens used to play Tic Tac toy with paper and pencil when one of them is “X“ and the other is “O“ and if one of the players get three of the their marks on the bord in row or column or one of the two diagonals , they WIN 
 And when the bord fills up with neither player winning the game break even.
 
+***
+
 # 2.	Simple run for Tic Tac Toy Game 
 
 ![image](https://user-images.githubusercontent.com/32684082/35981692-31c510c8-0cee-11e8-91c0-ec9cf6b94e93.png)
  ![image](https://user-images.githubusercontent.com/32684082/35982079-29b32504-0cef-11e8-80b7-b3c02d82bbd2.png)
 
+***
+
 # 3.	The Tic Tac Toy source code :
 Please copy the code from below link to your shell and run it:
 [source code]( https://github.com/basemdabbour/AS-GAME/blob/master/tictactoy-DS-AS-2018.py)
+
+***
 
 # 4.	Game Design: 
 Here is how the Flowchart for Tic Tac Toy look like, in this game the player (you) will choose between X and O and who take the first turn will be randomly choosen by using random module in python 
@@ -53,11 +61,13 @@ Here is how the Flowchart for Tic Tac Toy look like, in this game the player (yo
 
  ![image](https://user-images.githubusercontent.com/32684082/35982237-94c08dc8-0cef-11e8-864a-6ec0f75482b2.png)
 
+***
+
 # 5.	Game in details with functions :
 
 In this program, the Tic Tac Toe board is simply represented as a list of strings. Each string will represent one of the nine spaces on the board (either be 'X' for the X player, 'O' for the O player, or a single space ' ' for a blank space.). To make it easier to remember which index in the list is for which space, same as the numbers on a keyboard’s number keypad, as per the Figure 4 we can also agree that list of 10 strings stored in variable board will make board [5] in center, board [1] in bottom left and board [6] in the right side and so on so forth 
 
-Functions:
+**Functions:**
 •	**GameBoard() :** function to draw the board of strings (1 till 9)
 
 •	**inputPlayerletter() :** function so the player can choose which letter will start with “X” or “O” , and the computer will get the second letter.
@@ -83,6 +93,8 @@ Functions:
 •	**isboardFull():** Function that returns True in case all moves(10 strings 1-9, index 0 not used) has already passed through with “X” or “O” , and False in case of any spaces found not filled yet , in other words , isbordFull() invert function of FreeSpace(). 
 
 
+***
+
 # 6.	UML Diagrams :
 •	Class Diagram :
 
@@ -92,6 +104,8 @@ Functions:
 
 ![image](https://user-images.githubusercontent.com/32684082/35982396-fefbcbf8-0cef-11e8-9bc1-ff4015bc3325.png)
 
+
+***
 
 # 7.	SonarQube – Metrics : 	
 With SonarQube we can check how much the code is clean from bugs and vulnrability 
@@ -106,6 +120,8 @@ the following command will scan the code and do the test:
 and the result will be like this :
 
 ![image](https://user-images.githubusercontent.com/32684082/35982446-1f994f34-0cf0-11e8-9a4a-365f5d6bc25d.png)
+
+***
 
 # 8.	Clean Code Development :
 
@@ -173,11 +189,15 @@ Always make hyposis to check if there is any problem and solution for it: run te
     return chooseRandomMoveFromList(board, [ 2, 4, 6, 8 ])
 
 
+***
+
 # 9.	Continous Delivery :
 With the help of the Git plugin Jenkins can easily pull source code from any Git repository that the Jenkins build node can access.
  
 ![image](https://user-images.githubusercontent.com/32684082/35982831-06fbca5a-0cf1-11e8-95b0-9fb917371e8e.png)
 
+
+***
 
 # 10.	AOP jointpoints:
 
@@ -189,6 +209,8 @@ The big picture was broken into smaller pieces of concern which improve the prog
 In this figure, we can consider the component based approach for implementing an observer pattern. The board game and players are components, which means that in the board game, each player is an observer who needs to be notified whenever the board game is changed by another player. However it’s connecting the board and the player by a notification bus as shown in (a) which describe the connectors between the components. 
 The connector represents communication channels between board game and player, whenever a change happened, it will update the player about that change.  
 
+
+***
 
 # 11.	 DSL Demo example:
 
@@ -205,25 +227,32 @@ There are several examples of public DSL which are used a lot :
 
 
 `@startuml`
+
 `actor Customer1`
+
 `actor Customer2`
+
 `database database`
+
 `Customer1 -> Supplier: Request a refund `
+
 `Supplier -> database: Verify data`
+
 `Supplier -> MyUser: Issue a refund`
+
 `@enduml`
-
-akljdlsaj
-hkdsljflds
-***
-
-
 
 From that code, we will get the following sequance diagram :
 
 ![image](https://user-images.githubusercontent.com/32684082/35988305-5db0813a-0cfe-11e8-80ac-37fe8044866e.png)
 
 
+***
+
 # 12.	Logic Solver:
+
+
+
+***
 
 # 13.	Scala Code:
