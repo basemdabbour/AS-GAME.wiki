@@ -49,7 +49,7 @@ Here is how the Flowchart for Tic Tac Toy look like, in this game the player (yo
 **TTT Flowchart**
 ![image](https://user-images.githubusercontent.com/32684082/35982148-5a052e5a-0cef-11e8-891e-e793189dffb4.png)
  
-Note: the board is numbered as keyboard number pad as per the following sample:
+> Note: the board is numbered as keyboard number pad as per the following sample:
 
  ![image](https://user-images.githubusercontent.com/32684082/35982237-94c08dc8-0cef-11e8-864a-6ec0f75482b2.png)
 
@@ -204,14 +204,19 @@ There are several examples of public DSL which are used a lot :
 •	PlantUML – A DSL to draw UML diagrams :PlantUML Can be used to define UML diagrams of different kinds. For example we can define a sequence diagram as per the following DSL Demo example snippet:
 
 
-> @startuml
-> actor Customer1
-> actor Customer2
-> database database
-> Customer1 -> Supplier: Request a refund 
-> Supplier -> database: Verify data
-> Supplier -> MyUser: Issue a refund
-> @enduml
+`@startuml`
+`actor Customer1`
+`actor Customer2`
+`database database`
+`Customer1 -> Supplier: Request a refund `
+`Supplier -> database: Verify data`
+`Supplier -> MyUser: Issue a refund`
+`@enduml`
+
+akljdlsaj
+hkdsljflds
+***
+
 
 
 From that code, we will get the following sequance diagram :
