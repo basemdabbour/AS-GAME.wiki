@@ -95,6 +95,7 @@ Please copy the below code to your shell and run it:
 
 The below figure shows how the Flowchart for this Tic Tac Toe looks like, in this game the player (you) will choose between "X" and "O" and who take the first turn will be randomly chosen by using random module in python “ import random ”
 
+**Tic Tac Toe flowchart:**
 
 ![ttt-flowchart1](https://user-images.githubusercontent.com/32684082/36035101-40121400-0db6-11e8-810a-a12a35f20aba.png)
 
