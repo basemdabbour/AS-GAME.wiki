@@ -125,10 +125,10 @@ In this program, the Tic Tac Toe board is simply represented as a list of string
 **Functions**
 
 
-•	**[GameBoard( )](https://github.com/basemdabbour/AS-GAME/blob/23ce88c3897411dd82584491265d6eab627a19de/tictactoe-DS-AS-2018.py#L6) ** function to draw the board of strings (1 till 9).
+•	**[GameBoard( )](https://github.com/basemdabbour/AS-GAME/blob/23ce88c3897411dd82584491265d6eab627a19de/tictactoe-DS-AS-2018.py#L6)** function to draw the board of strings (1 till 9).
 
 
-•	**i[inputPlayerletter( )](https://github.com/basemdabbour/AS-GAME/blob/23ce88c3897411dd82584491265d6eab627a19de/tictactoe-DS-AS-2018.py#L25):** function so the player can choose which letter will start with “X” or “O” , and the computer will get the second letter.
+•	**[inputPlayerletter( )](https://github.com/basemdabbour/AS-GAME/blob/23ce88c3897411dd82584491265d6eab627a19de/tictactoe-DS-AS-2018.py#L25)** function so the player can choose which letter will start with “X” or “O” , and the computer will get the second letter.
 
 
 •	**[whoGoesFirst()](https://github.com/basemdabbour/AS-GAME/blob/23ce88c3897411dd82584491265d6eab627a19de/tictactoe-DS-AS-2018.py#L40):** function to randomly choose the player who will go first in the game , in this case player or computer 
@@ -173,7 +173,7 @@ In this program, the Tic Tac Toe board is simply represented as a list of string
   
   
   
-•	**Use Case Diagram **
+•	**Use Case Diagram**
 
  
 ![image](https://user-images.githubusercontent.com/32684082/35982396-fefbcbf8-0cef-11e8-9bc1-ff4015bc3325.png)
@@ -403,17 +403,28 @@ There are several examples of public DSL which are used a lot as per the followi
 •	PlantUML – A DSL to draw UML diagrams: PlantUML Can be used to define UML diagrams of different kinds.
 
 
-For example using **PlantUML**, we can define a sequence diagram as per the following DSL Demo example snippet:
+For example using **[PlantUML](http://plantuml.com/)**, we can define a [Sequence Diagram](http://www.plantuml.com/plantuml/uml/SyfFKj2rKt3CoKnELR1Io4ZDoSa70000) as per the following DSL Demo example snippet:
 
 ```
 @startuml
 actor Customer1
-actor customer2
-database database 
-Customer 1 -> Supplier : Request a refund
-Supplier -> database: Verify data
-Supplier -> Customer1
-Supplier -> Customer2
+actor Customer2
+actor Partner1
+actor Partner2
+database Database 
+Customer1 -> Partner1: Request a refund
+Partner1 -> Supplier:  Request a credit note
+Supplier -> Database:  Verify data
+Supplier -> Partner1:  Issue credit note
+Partner1 -> Customer1: Issue credit note
+
+Customer2 -> Partner2: Request a License
+Partner2 -> Customer2: Share a quote 
+Customer2 -> Partner2: Place a Purchase order
+Partner2 -> Supplier:  Process Purchase order
+Supplier -> Database:  Verify data
+Supplier -> Partner2:  issue License with invoice
+Partner2-> Customer2: Issue a license with invoice
 @enduml
 
 ```
@@ -441,7 +452,7 @@ In my code, I am focusing on two player games where Human-Player = +1, and Compu
 [click here to check the full research article about MM algorithm ](https://www.neverstopbuilding.com/blog/2013/12/13/tic-tac-toe-understanding-the-minimax-algorithm13)
 
 
-**How it works? **
+**How it works?**
 
 a)	We create a tree of all possible moves for all players to a certain depth.  
 
