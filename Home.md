@@ -384,6 +384,72 @@ From that code, we will get the following sequence diagram:
 
 # 12.	Logic Solver:
 
+By using The MiniMax (MM) Algorithm, an unbeatable game can be built 
+This algorithm designed for perfect information game (chess, checkers  ...etc.)
+This Algorithm could calculate all the possible moves available for the computer player and use some metric to determine the best possible move. 
+The following research which has been done In 2013, shows that the Minmax algorithm was the right for the job.
+In my code, I am focusing on two player games where Human-Player = +1, and Computer Player = -1 
+
+
+
+**How it works? **
+
+a)	We create a tree of all possible moves for all players to a certain depth.  
+
+b)	Each position or node of the tree holds a heuristic value which basically it’s the state of the game in single value, so who is wining and who is losing? , so if there is a situation on tree in which player1 wins it would be represented by positive infinity ,and if there is a situation where player2/computer wins it will be represented as negative infinity , and if neither so its either 0 or somewhere in between [-1,+1].
+
+c)	Now after the tree has been created, then the algorithm goes to the bottom of the tree and works its way upwards deciding what is the best possible move for each player when it is their turn, which means listing out all the bad moves for that player and then take step upwards and repeat it for the opposite player, so its like removing/filtering all the bad moves for both. 
+
+d)	From sys import maxsize : since computer cant assign value to infinity , instead we will import maxsize module in python , max size integer which is big number(positive) or small number(negative), and this value will be used to represent infinity or when the player wins or loses.
+
+e)	Create Node class , or you can name it anything other than “Node”, and this node will build the tree.
+
+f)	In this implementation , Human player is treated as maximizing player and the Computer is minimizing player and evaluating the board stats with minimizing player/computer.
+
+g)	In my code, function isWinner() checking if the player got the same letter 3 times in one of row/column/diagonal and returns true if the player won and false if player lost.
+
+
+With Minmax (MM) algorithm, adding two functions to calculate the _**minimum and maximum score**_ per the following sample and simple code to descripte the algorithm:
+
+
+`def MinScore(board):`
+  `if isWinner(board, 'x'):`
+      `return True`
+  `elif isWinner(board, 'o'):`
+      `return False`
+  `elif isboardFull(board):`
+      `return 0`
+  `else:`
+    `bestMoveValue = 100`
+    `move = 0`
+    `for i in range(1,10):`
+        `newBoard = MakeAMove(board, minPlayer, i)`
+        `if (newBoard==True):`
+            `predictedMoveValue = maxScore(newBoard)`
+        `if (predictedMoveValue < bestMoveValue):`
+         `bestMoveValue = predictedMoveValue`
+            `move = i`
+    `return bestMoveValue`
+
+
+`def MaxScore(board):`
+  `if isWinner(board, 'x'):`
+      `return True`
+  `elif isWinner(board, 'o'):`
+      `return False`
+  `elif isboardFull(board):`
+      `return 0`
+  `else:`
+    `bestMoveValue = 100`
+    `move = 0`
+    `for i in range(1,10):`
+        `newBoard = MakeAMove(board, minPlayer, i)`
+        `if (newBoard==True):`
+            `predictedMoveValue = maxScore(newBoard)`
+        `if (predictedMoveValue > bestMoveValue):`
+         `bestMoveValue = predictedMoveValue`
+            `move = i`
+    `return bestMoveValue`
 
 
 
