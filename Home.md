@@ -360,15 +360,18 @@ There are several examples of public DSL which are used a lot:
 
 For example using PlantUML, we can define a sequence diagram as per the following DSL Demo example snippet:
 
-`@startuml`
-`actor Customer1`
-`actor customer2`
-`database database` 
-`Customer 1 -> Supplier : Request a refund`
-`Supplier -> database: Verify data`
-`Supplier -> Customer1`
-`Supplier -> Customer2`
-`@enduml`
+```
+@startuml
+actor Customer1
+actor customer2
+database database 
+Customer 1 -> Supplier : Request a refund
+Supplier -> database: Verify data
+Supplier -> Customer1
+Supplier -> Customer2
+@enduml
+
+```
 
 
 
@@ -413,64 +416,52 @@ g)	In my code, function isWinner() checking if the player got the same letter 3 
 With Minmax (MM) algorithm, adding two functions to calculate the _**minimum and maximum score**_ per the following sample and simple code to descripte the algorithm:
 
 
-`def MinScore(board):`
-  `if isWinner(board, 'x'):`
-      `return True`
-  `elif isWinner(board, 'o'):`
-      `return False`
-  `elif isboardFull(board):`
-      `return 0`
-  `else:`
-    `bestMoveValue = 100`
-    `move = 0`
-    `for i in range(1,10):`
-        `newBoard = MakeAMove(board, minPlayer, i)`
-        `if (newBoard==True):`
-            `predictedMoveValue = maxScore(newBoard)`
-        `if (predictedMoveValue < bestMoveValue):`
-         `bestMoveValue = predictedMoveValue`
-            `move = i`
-    `return bestMoveValue`
+```
+
+def MinScore(board):
+  if isWinner(board, 'x'):
+      return True
+  elif isWinner(board, 'o'):
+      return False
+  elif isboardFull(board):
+      return 0
+  else:
+    bestMoveValue = 100
+    move = 0
+    for i in range(1,10):
+        newBoard = MakeAMove(board, minPlayer, i)
+        if (newBoard==True):
+            predictedMoveValue = maxScore(newBoard)
+        if (predictedMoveValue < bestMoveValue):
+         bestMoveValue = predictedMoveValue
+            move = i
+    return bestMoveValue
+
+```
 
 
+```
 
-`def MaxScore(board):`
+def MaxScore(board):
+  if isWinner(board, 'x'):
+      return True
+  elif isWinner(board, 'o'):
+      return False
+  elif isboardFull(board):
+      return 0
+  else:
+    bestMoveValue = 100
+    move = 0
+    for i in range(1,10):
+        newBoard = MakeAMove(board, minPlayer, i)
+        if (newBoard==True):
+            predictedMoveValue = maxScore(newBoard)
+        if (predictedMoveValue > bestMoveValue):
+         bestMoveValue = predictedMoveValue
+            move = i
+    return bestMoveValue
 
-  `if isWinner(board, 'x'):`
-
-      `return True`
-
-  `elif isWinner(board, 'o'):`
-
-      `return False`
-
-  `elif isboardFull(board):`
-
-      `return 0`
-
-  `else:`
-
-    `bestMoveValue = 100`
-
-    `move = 0`
-
-    `for i in range(1,10):`
-
-        `newBoard = MakeAMove(board, minPlayer, i)`
-
-        `if (newBoard==True):`
-
-            `predictedMoveValue = maxScore(newBoard)`
-
-        `if (predictedMoveValue > bestMoveValue):`
-
-         `bestMoveValue = predictedMoveValue`
-
-            `move = i`
-
-    `return bestMoveValue`
-
-
+```
 
 
 
