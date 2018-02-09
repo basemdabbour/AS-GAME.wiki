@@ -351,7 +351,14 @@ With the help of the [Git plugin](https://wiki.jenkins-ci.org/display/JENKINS/Gi
 
 # 10.	AOP jointpoints
 
-The below figure shows Separate deferent concerns of implementing the Observer pattern in the context of TicTacToe a board game of Two or more players each modify the board game and need to be notified whenever some of the other players has changed the board, this is one of the powerful illustration of the AOP technique.
+
+AOP is very useful to avoid cross-cutting features that affect multiple components of the system.
+Some examples are logging, timing, security authorization, etc.
+In the case of Tic Tac Toe we can use AOP to add logging to the code, so instead of adding log.print to each function in the program we can define one logging Aspect and define a joint-point of all the main functions that we need to add log to.
+
+
+
+The below figure shows separate deferent concerns of implementing the Observer pattern in the context of TicTacToe a board game of Two or more players each modify the board game and need to be notified whenever some of the other players has changed the board, this is one of the powerful illustration of the AOP technique.
 
 
 The big picture was broken into smaller pieces of concern which improve the programming style.
@@ -442,8 +449,29 @@ the PlantUML shell, you will get the following sequence diagram as output
 
 
 
+We can define a DSL for Tic Tac Toe game definition and playing, let's say we want to extend Tic Tac Toe to support
+user defined game size and number of players:
+
+```
 
 
+GAME 5X5
+PLAYERS 3
+PLAYER_SIGN 1 *
+PLAYER_SIGN 2 O
+PLAYER_SIGN 2 &
+START
+
+PLAYER_CHOICE 1 (2,2)
+PLAYER_CHOICE 2 (3,4)
+.
+.
+.
+.
+EXIT
+
+
+```
 
 # 12.	Logic Solver
 
