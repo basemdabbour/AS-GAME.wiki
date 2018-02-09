@@ -100,17 +100,6 @@ And when the board fills up with neither player winning the game break even.
 
 
 
-9)      Copy and paste the code to Python file that you created 
-
-
-
-10)     Click Run 
-
-
-
-11)     Enjoy playing!
-
-
 
 
 
