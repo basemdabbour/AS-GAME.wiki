@@ -431,11 +431,13 @@ Partner2-> Customer2: Issue a license with invoice
 
 
 
-From that code, we will get the following sequence diagram
+Click [Here](http://www.plantuml.com/plantuml/uml/SyfFKj2rKt3CoKnELR1Io4ZDoSa70000) and copy and past the above code in 
+the PlantUML shell, you will get the following sequence diagram as output
+
+
  
 
 ![image](https://user-images.githubusercontent.com/32684082/35988305-5db0813a-0cfe-11e8-80ac-37fe8044866e.png)
-
 
 
 
