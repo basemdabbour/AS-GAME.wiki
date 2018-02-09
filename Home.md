@@ -98,7 +98,11 @@ And when the board fills up with neither player winning the game break even.
 
 8)	[Click Here to check the source code ](https://github.com/basemdabbour/AS-GAME/blob/master/tictactoy-DS-AS-2018.py)
 
+9) Copy and paste the code to Python file that you created 
 
+10) Click Run
+
+11) Have Fun!
 
 
 
