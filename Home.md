@@ -390,6 +390,7 @@ This Algorithm could calculate all the possible moves available for the computer
 The following research which has been done In 2013, shows that the Minmax algorithm was the right for the job.
 In my code, I am focusing on two player games where Human-Player = +1, and Computer Player = -1 
 
+[click here to check the full research article about MM algorithm ](https://www.neverstopbuilding.com/blog/2013/12/13/tic-tac-toe-understanding-the-minimax-algorithm13)
 
 
 **How it works? **
@@ -413,42 +414,77 @@ With Minmax (MM) algorithm, adding two functions to calculate the _**minimum and
 
 
 `def MinScore(board):`
+
   `if isWinner(board, 'x'):`
+
       `return True`
+
   `elif isWinner(board, 'o'):`
+
       `return False`
+
   `elif isboardFull(board):`
+
       `return 0`
+
   `else:`
+
     `bestMoveValue = 100`
+
     `move = 0`
+
     `for i in range(1,10):`
+
         `newBoard = MakeAMove(board, minPlayer, i)`
+
         `if (newBoard==True):`
+
             `predictedMoveValue = maxScore(newBoard)`
+
         `if (predictedMoveValue < bestMoveValue):`
+
          `bestMoveValue = predictedMoveValue`
+
             `move = i`
+
     `return bestMoveValue`
 
 
+
 `def MaxScore(board):`
+
   `if isWinner(board, 'x'):`
+
       `return True`
+
   `elif isWinner(board, 'o'):`
+
       `return False`
+
   `elif isboardFull(board):`
+
       `return 0`
+
   `else:`
+
     `bestMoveValue = 100`
+
     `move = 0`
+
     `for i in range(1,10):`
+
         `newBoard = MakeAMove(board, minPlayer, i)`
+
         `if (newBoard==True):`
+
             `predictedMoveValue = maxScore(newBoard)`
+
         `if (predictedMoveValue > bestMoveValue):`
+
          `bestMoveValue = predictedMoveValue`
+
             `move = i`
+
     `return bestMoveValue`
 
 
