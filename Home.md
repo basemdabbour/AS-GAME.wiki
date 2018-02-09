@@ -470,8 +470,13 @@ PLAYER_CHOICE 2 (3,4)
 .
 EXIT
 
-
 ```
+
+
+> **Note**: The methods **addChoice **and **hasAWinner **are just templates to explain the idea without implementation.
+
+
+
 
 # 12.	Logic Solver
 
@@ -556,6 +561,33 @@ def MaxScore(board):
 
 # 13.	Scala Code
 
+This following is sample data structure of Tic Tac Toe game:
+ 
+```
+
+
+case class Point(x:Int, y:Int)
+
+case class Choice(p:Player, p:Point)
+
+case class Player(name:String, sign:Char)
+
+case class Board(width:Int, height:Int)
+
+class Game(board:Board, p1: Player, p2:Player, choices: List[Choice]) {
+  addChoice(c:Choice):Game {
+  
+  }
+
+  hasAWinner():Boolean {
+  
+  }
+}
+
+
+```
+
+Note: The methods addChoice and hasAWinner are just templates to explain the idea without implementation.
 
 
 
