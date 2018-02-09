@@ -231,11 +231,18 @@ Writing any software is the most complicated endeavors for human, as Bidan Kerni
 
 Using function is a block of reusable line of codes that is used to perform a specific action and its one of the important steps when writing software code in any programing language. 
 List of advantages
+
 •	Reducing duplication of code.
+
 •	Decomposing complex problems into simpler pieces.
+
 •	Improving clarity of the code.
+
 •	Reuse of code.
+
 •	Information hiding.
+
+
 You can see all TicTacToy functions previouslly in section 5 - Game In Details.
 
 
@@ -246,8 +253,13 @@ A module can contain executable statements as well as function definitions.
 These statements are intended to initialize the module. They are executed only the first time the module name is encountered in an import statement.
 Each module has its own private symbol table, which is used as the global symbol table by all functions defined in the module.
 
+
 The Advantages
+
+
 •	No global namespace for objects 
+
+
 •	Python Modules are very easy to import and use 
 
 In Tic Tac Toe game, a "random" module is imported not just to reduce the lines of code, but also contain useful commands as per the following
@@ -365,18 +377,33 @@ The connector represents communication channels between board game and player, w
 Domain Specific Languages can serve all sort of purposes. They can be used in different contexts and by different kinds of users. Some DSLs are intended to be used by programmers, and therefore are more technical, while others are intended to be used by someone who is not a programmer and therefore they use less geeky concepts and syntax.
 
 
-There are several examples of public DSL which are used a lot:
+There are several examples of public DSL which are used a lot as per the following 
 
-•	DOT – A DSL to define graphs
-•	Sed – A DSL to define text transformation
-•	Gawk – A DSL to print and process text
-•	Website-spec – A DSL for functional web testing
-•	SQL – databases
-•	HTML – web layout
-•	UML – visual modeling
+•	DOT – A DSL to define graphs.
+
+
+•	Sed – A DSL to define text transformation.
+
+
+•	Gawk – A DSL to print and process text.
+
+
+•	Website-spec – A DSL for functional web testing.
+
+
+•	SQL – databases.
+
+
+•	HTML – web layout.
+
+
+•	UML – visual modeling.
+
+
 •	PlantUML – A DSL to draw UML diagrams: PlantUML Can be used to define UML diagrams of different kinds.
 
-For example using PlantUML, we can define a sequence diagram as per the following DSL Demo example snippet:
+
+For example using **PlantUML**, we can define a sequence diagram as per the following DSL Demo example snippet:
 
 ```
 @startuml
