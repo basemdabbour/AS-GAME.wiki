@@ -414,38 +414,22 @@ With Minmax (MM) algorithm, adding two functions to calculate the _**minimum and
 
 
 `def MinScore(board):`
-
   `if isWinner(board, 'x'):`
-
       `return True`
-
   `elif isWinner(board, 'o'):`
-
       `return False`
-
   `elif isboardFull(board):`
-
       `return 0`
-
   `else:`
     `bestMoveValue = 100`
-
     `move = 0`
-
     `for i in range(1,10):`
-
         `newBoard = MakeAMove(board, minPlayer, i)`
-
         `if (newBoard==True):`
-
             `predictedMoveValue = maxScore(newBoard)`
-
         `if (predictedMoveValue < bestMoveValue):`
-
          `bestMoveValue = predictedMoveValue`
-
             `move = i`
-
     `return bestMoveValue`
 
 
