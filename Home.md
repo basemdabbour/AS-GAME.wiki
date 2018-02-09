@@ -428,7 +428,6 @@ With Minmax (MM) algorithm, adding two functions to calculate the _**minimum and
       `return 0`
 
   `else:`
-
     `bestMoveValue = 100`
 
     `move = 0`
