@@ -80,7 +80,7 @@ And when the board fills up with neither player winning the game break even.
 
 
 
-# 3.	The Tic Tac Toe source code
+# 3.	How to Run?
 
 1)	Download Pycharm Professional from here 
 
